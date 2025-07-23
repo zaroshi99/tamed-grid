@@ -2,3 +2,4 @@
 
 - 2025-07-22: add batch mint support
 - 2025-07-22: add collection config
+- 2025-07-23: add frontend skeleton
