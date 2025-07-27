@@ -5,3 +5,4 @@
 - 2025-07-23: add frontend skeleton
 - 2025-07-23: add batch mint support
 - 2025-07-24: add pinata upload helper
+- 2025-07-27: update README with setup instructions
