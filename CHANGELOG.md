@@ -8,3 +8,4 @@
 - 2025-07-27: update README with setup instructions
 - 2025-07-30: add opensea metadata fields
 - 2025-08-02: add events for tracking
+- 2025-08-02: add CI workflow
