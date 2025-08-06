@@ -10,3 +10,4 @@
 - 2025-08-02: add events for tracking
 - 2025-08-02: add CI workflow
 - 2025-08-06: update license headers
+- 2025-08-06: update contract compiler
