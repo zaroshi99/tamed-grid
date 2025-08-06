@@ -9,3 +9,4 @@
 - 2025-07-30: add opensea metadata fields
 - 2025-08-02: add events for tracking
 - 2025-08-02: add CI workflow
+- 2025-08-06: update license headers
