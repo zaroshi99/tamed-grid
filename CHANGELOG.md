@@ -12,3 +12,4 @@
 - 2025-08-06: update license headers
 - 2025-08-06: update contract compiler
 - 2025-08-06: add batch mint support
+- 2025-08-08: add pinata upload helper
