@@ -18,3 +18,4 @@
 - 2025-08-13: refactor contract for gas efficiency
 - 2025-08-18: reduce contract size
 - 2025-08-18: bump dependency versions
+- 2025-08-18: add initial project scaffold
