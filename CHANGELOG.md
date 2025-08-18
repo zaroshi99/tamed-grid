@@ -17,3 +17,4 @@
 - 2025-08-09: fix nonce handling in mint
 - 2025-08-13: refactor contract for gas efficiency
 - 2025-08-18: reduce contract size
+- 2025-08-18: bump dependency versions
