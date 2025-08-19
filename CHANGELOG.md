@@ -19,3 +19,4 @@
 - 2025-08-18: reduce contract size
 - 2025-08-18: bump dependency versions
 - 2025-08-18: add initial project scaffold
+- 2025-08-19: reduce contract size
