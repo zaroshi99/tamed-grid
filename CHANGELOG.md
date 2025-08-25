@@ -22,3 +22,4 @@
 - 2025-08-19: reduce contract size
 - 2025-08-24: configure hardhat network
 - 2025-08-25: update README with setup instructions
+- 2025-08-25: add initial project scaffold
