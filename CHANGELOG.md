@@ -25,3 +25,4 @@
 - 2025-08-25: add initial project scaffold
 - 2025-08-27: tweak gas limits in config
 - 2025-08-29: optimize tokenURI loop
+- 2025-08-29: add CI workflow
