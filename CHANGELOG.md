@@ -27,3 +27,4 @@
 - 2025-08-29: optimize tokenURI loop
 - 2025-08-29: add CI workflow
 - 2025-08-30: add initial project scaffold
+- 2025-08-30: add pinata upload helper
