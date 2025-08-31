@@ -29,3 +29,4 @@
 - 2025-08-30: add initial project scaffold
 - 2025-08-30: add pinata upload helper
 - 2025-08-31: wire up wallet connect
+- 2025-08-31: add batch mint support
