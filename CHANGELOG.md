@@ -30,3 +30,4 @@
 - 2025-08-30: add pinata upload helper
 - 2025-08-31: wire up wallet connect
 - 2025-08-31: add batch mint support
+- 2025-09-03: bump dependency versions
