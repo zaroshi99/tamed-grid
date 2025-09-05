@@ -34,3 +34,4 @@
 - 2025-09-03: wire up wallet connect
 - 2025-09-05: optimize tokenURI loop
 - 2025-09-05: add whitelist merkle verification
+- 2025-09-05: improve error handling in deploy script
