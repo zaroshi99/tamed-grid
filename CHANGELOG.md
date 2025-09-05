@@ -32,3 +32,4 @@
 - 2025-08-31: add batch mint support
 - 2025-09-03: bump dependency versions
 - 2025-09-03: wire up wallet connect
+- 2025-09-05: optimize tokenURI loop
