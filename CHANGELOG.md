@@ -35,3 +35,4 @@
 - 2025-09-05: optimize tokenURI loop
 - 2025-09-05: add whitelist merkle verification
 - 2025-09-05: improve error handling in deploy script
+- 2025-09-09: add whitelist merkle verification
