@@ -36,3 +36,4 @@
 - 2025-09-05: add whitelist merkle verification
 - 2025-09-05: improve error handling in deploy script
 - 2025-09-09: add whitelist merkle verification
+- 2025-09-12: add .env.example
