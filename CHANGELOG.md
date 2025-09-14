@@ -39,3 +39,4 @@
 - 2025-09-12: add .env.example
 - 2025-09-12: add whitelist merkle verification
 - 2025-09-12: clean up unused imports
+- 2025-09-14: bump dependency versions
