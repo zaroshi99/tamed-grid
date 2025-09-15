@@ -42,3 +42,4 @@
 - 2025-09-14: bump dependency versions
 - 2025-09-14: bump dependency versions
 - 2025-09-15: add initial project scaffold
+- 2025-09-15: refactor contract for gas efficiency
