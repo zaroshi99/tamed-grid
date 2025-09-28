@@ -44,3 +44,4 @@
 - 2025-09-15: add initial project scaffold
 - 2025-09-15: refactor contract for gas efficiency
 - 2025-09-28: add metadata generation script
+- 2025-09-28: refactor contract for gas efficiency
