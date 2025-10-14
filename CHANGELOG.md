@@ -48,3 +48,4 @@
 - 2025-09-29: add pinata upload helper
 - 2025-09-29: add security notes
 - 2025-10-14: add initial project scaffold
+- 2025-10-14: add events for tracking
