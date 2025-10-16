@@ -50,3 +50,4 @@
 - 2025-10-14: add initial project scaffold
 - 2025-10-14: add events for tracking
 - 2025-10-16: add pinata upload helper
+- 2025-10-16: add .env.example
