@@ -51,3 +51,4 @@
 - 2025-10-14: add events for tracking
 - 2025-10-16: add pinata upload helper
 - 2025-10-16: add .env.example
+- 2025-10-17: fix mint logic edge case
