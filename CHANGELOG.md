@@ -57,3 +57,4 @@
 - 2025-11-05: wire up wallet connect
 - 2025-11-06: add collection config
 - 2025-11-06: fix nonce handling in mint
+- 2025-11-06: wire up wallet connect
