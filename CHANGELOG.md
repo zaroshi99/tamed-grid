@@ -55,3 +55,4 @@
 - 2025-10-19: update contract compiler
 - 2025-11-05: add opensea metadata fields
 - 2025-11-05: wire up wallet connect
+- 2025-11-06: add collection config
