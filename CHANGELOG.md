@@ -56,3 +56,4 @@
 - 2025-11-05: add opensea metadata fields
 - 2025-11-05: wire up wallet connect
 - 2025-11-06: add collection config
+- 2025-11-06: fix nonce handling in mint
