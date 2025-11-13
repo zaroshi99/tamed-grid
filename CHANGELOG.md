@@ -59,3 +59,4 @@
 - 2025-11-06: fix nonce handling in mint
 - 2025-11-06: wire up wallet connect
 - 2025-11-08: add pinata upload helper
+- 2025-11-13: add tests for the allowlist
